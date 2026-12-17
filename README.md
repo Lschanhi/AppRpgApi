@@ -221,8 +221,8 @@ POST /Disputas/DisputaEmGrupo
 
 ## Requisitos
 
-* Visual Studio 2022
-* .NET 8 ou superior
+* IDE compatível com .NET 9, .NET MAUI e arquivos de solução .slnx
+* SDK .NET 9 e workload .NET MAUI
 * Android SDK
 * Emulador Android ou dispositivo físico
 
@@ -231,20 +231,21 @@ POST /Disputas/DisputaEmGrupo
 1. Clone o repositório
 
 ```bash
-git clone <repositorio>
+git clone https://github.com/Lschanhi/AppRpgApi.git
+cd AppRpgApi
 ```
 
 2. Abra a solução
 
 ```text
-AppRpgEtec.sln
+AppRpgEtec.slnx
 ```
 
 3. Restaure os pacotes NuGet
 
 4. Compile o projeto
 
-5. Execute em um dispositivo Android
+5. Configure o endereço de uma API acessível e autorizada, conforme o código em `AppRpgEtec/Services/`, e execute em um dispositivo Android. Não utilize tokens ou credenciais reais em código versionado.
 
 ---
 
@@ -268,10 +269,8 @@ Durante o desenvolvimento deste projeto foram aplicados conhecimentos de:
 
 # Integrantes
 
-| Nome               | RM     |
-| ------------------ | ------ |
-| Lucas Soler Chanhi | 251400 |
-| Icaro Dias Camargo | 190585 |
+- Lucas Soler Chanhi
+- Icaro Dias Camargo
 
 ---
 
